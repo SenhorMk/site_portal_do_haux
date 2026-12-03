@@ -1,0 +1,23 @@
+{% doc %}
+  Products of a subcategory's collection inside the Produtos menu: up to four, each with a small photo,
+  then "Ver todos" when the collection has more. Renders nothing for a missing or empty collection.
+
+  @param {object} collection - The subcategory's collection
+{% enddoc %}
+{%- if collection != blank and collection.products_count > 0 -%}
+  <ul class="portal-mega__items-list" role="list">
+    {%- for product in collection.products limit: 4 -%}
+      <li>
+        <a class="portal-mega__product" href="{{ product.url }}">
+          {%- if product.featured_image -%}
+            {{- product.featured_image | image_url: width: 96, height: 96, crop: 'center' | image_tag: loading: 'lazy', width: 32, height: 32, alt: '', class: 'portal-mega__product-image' -}}
+          {%- endif -%}
+          <span>{{ product.title | escape }}</span>
+        </a>
+      </li>
+    {%- endfor -%}
+    {%- if collection.products_count > 4 -%}
+      <li><a class="portal-mega__more" href="{{ collection.url }}">Ver todos ({{ collection.products_count }})</a></li>
+    {%- endif -%}
+  </ul>
+{%- endif -%}

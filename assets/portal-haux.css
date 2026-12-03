@@ -243,6 +243,13 @@
 .portal-mega__subs a:focus-visible { outline: 2px solid var(--portal-mata); outline-offset: 2px; }
 .portal-header .portal-drawer__subs { gap: 0; margin: -.4rem 0 1.2rem; padding-inline-start: 4.4rem; }
 .portal-drawer__subs a { min-height: 4.4rem; font-size: 1.5rem; }
+/* Products of a subcategory, nested under it (live from its collection). */
+.portal-header .portal-mega__items-list { display: flex; flex-direction: column; gap: .2rem; margin: .2rem 0 .8rem .2rem; padding: 0 0 0 1rem; list-style: none; border-inline-start: 1px solid var(--portal-border); }
+.portal-header .portal-mega__product { display: flex; align-items: center; gap: .8rem; min-height: 3.6rem; color: var(--portal-text-secondary); font: 400 1.3rem/1.35 var(--portal-body); text-decoration: none; }
+.portal-mega__product-image { flex: none; width: 3.2rem; height: 3.2rem; border-radius: .3rem; object-fit: cover; background: var(--portal-pergaminho); }
+.portal-header .portal-mega__product:is(:hover, :focus-visible) span, .portal-header .portal-mega__more:is(:hover, :focus-visible) { color: var(--portal-link); text-decoration: underline; text-underline-offset: .3rem; }
+.portal-header .portal-mega__more { display: flex; align-items: center; min-height: 3.2rem; color: var(--portal-link); font: 500 1.2rem/1.4 var(--portal-body); letter-spacing: .08em; text-decoration: none; }
+.portal-header .portal-drawer__subs .portal-mega__product { min-height: 4.4rem; font-size: 1.4rem; }
 .portal-mega__soon { margin-inline-start: .35rem; color: var(--portal-text-muted); font: 400 1rem/1 var(--portal-body); letter-spacing: normal; text-transform: none; }
 .portal-mega__category {
   display: inline-flex; align-items: center; width: 100%; min-height: 4.4rem;

@@ -75,6 +75,9 @@
           assign sub_url = product_search | append: encoded
         endif
         assign subs = subs | append: part[0] | append: '~' | append: sub_url
+        if sub_collection != blank
+          assign subs = subs | append: '~' | append: part[1]
+        endif
         unless forloop.last
           assign subs = subs | append: ';'
         endunless

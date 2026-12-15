@@ -6,6 +6,8 @@
      link is a category and its nested links are the subcategories. The store owner edits it there.
   2. The default structure below. Each destination is the configured Shopify URL (categories only), then
      an existing collection, then a real product search for the term. No dead links, no fake products.
+     A subcategory only appears when its collection exists and has products; a category only appears when
+     it has a visible subcategory or its own collection has products. Empty ones stay hidden until stocked.
 {% endcomment %}
 {%- liquid
   assign product_menu = linklists['menu-produtos']
@@ -42,6 +44,10 @@
     assign cell = row | split: '^'
     assign category_title = cell[0]
     assign destination = blank
+    assign category_collection = blank
+    if cell[2] != blank
+      assign category_collection = collections[cell[2]]
+    endif
     if cell[1] != blank
       assign destination = menu_settings[cell[1]]
     endif
@@ -68,21 +74,27 @@
       for entry in entries
         assign part = entry | split: '~'
         assign sub_collection = collections[part[1]]
-        if sub_collection != blank
-          assign sub_url = sub_collection.url
-        else
-          assign encoded = part[2] | url_encode
-          assign sub_url = product_search | append: encoded
+        if sub_collection == blank or sub_collection.products_count == 0
+          continue
         endif
-        assign subs = subs | append: part[0] | append: '~' | append: sub_url
-        if sub_collection != blank
-          assign subs = subs | append: '~' | append: part[1]
-        endif
-        unless forloop.last
+        if subs != ''
           assign subs = subs | append: ';'
-        endunless
+        endif
+        assign subs = subs | append: part[0] | append: '~' | append: sub_collection.url | append: '~' | append: part[1]
       endfor
     endif
+
+    assign category_has_products = false
+    if kind == 'events'
+      assign category_has_products = true
+    elsif subs != ''
+      assign category_has_products = true
+    elsif category_collection != blank and category_collection.products_count > 0
+      assign category_has_products = true
+    endif
+    unless category_has_products
+      continue
+    endunless
 
     render 'portal-menu-category', title: category_title, url: destination, subs: subs, mobile: mobile
   endfor

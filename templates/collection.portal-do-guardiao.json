@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "linha": {
@@ -7,32 +16,32 @@
           "type": "erva",
           "settings": {
             "name": "Patchouli",
-            "icon": "patchouli",
-            "note": "Folha de aroma terroso e profundo, que dá base e permanência."
+            "note": "Folha de aroma terroso e profundo, que dá base e permanência.",
+            "icon": "patchouli"
           }
         },
         "erva-2": {
           "type": "erva",
           "settings": {
             "name": "Canela",
-            "icon": "canela",
-            "note": "Casca enrolada de aroma doce e quente. É o calor da linha."
+            "note": "Casca enrolada de aroma doce e quente. É o calor da linha.",
+            "icon": "canela"
           }
         },
         "erva-3": {
           "type": "erva",
           "settings": {
             "name": "Lavanda",
-            "icon": "lavanda",
-            "note": "Aparece no fundo e equilibra a força das especiarias."
+            "note": "Aparece no fundo e equilibra a força das especiarias.",
+            "icon": "lavanda"
           }
         },
         "erva-4": {
           "type": "erva",
           "settings": {
             "name": "Cravo",
-            "icon": "cravo",
-            "note": "Botão seco de perfume intenso, que dá firmeza ao conjunto."
+            "note": "Botão seco de perfume intenso, que dá firmeza ao conjunto.",
+            "icon": "cravo"
           }
         }
       },
@@ -47,14 +56,14 @@
         "tagline": "Proteção, firmeza e força ancestral",
         "story_heading": "O fogo que guarda a casa",
         "story": "<p>Antes das fechaduras, era o fogo que guardava a casa. Ao redor dele a família se reunia, e dele vinham o calor e a sensação de estar protegido. O Portal do Guardião carrega essa memória.</p><p>Canela e cravo trazem o calor das especiarias, o patchouli dá profundidade de terra e a lavanda completa o conjunto. O aroma quente, intenso e envolvente convida à presença, à sustentação e ao resguardo energético, evocando a força ancestral do Guardião.</p><p>Use quando quiser firmar o espaço, antes de um encontro importante ou ao encerrar o dia.</p>",
-        "composition": "<p>Álcool, água, propilenoglicol e essências de cravo, canela, patchouli e lavanda.</p>",
-        "usage": "<p>Borrife suavemente, preenchendo o ambiente.</p><p>Faça movimentos conscientes, acompanhados de intenção e rezo, permitindo que a fragrância envolva o espaço e desperte simbolicamente a força das ervas e o propósito de cada portal.</p>",
-        "product": "defumador-limpeza-e-descarrego",
+        "product": "defumador-liquido-portal-do-guardiao",
         "spray_text": "Defumador de ambiente, 100 ml. Um borrifo leva as ervas para o espaço, sem fogo e sem fumaça.",
         "oil_title": "Óleo essencial Portal do Guardião, 30 ml",
         "oil_text": "Proteção e firmeza. Um blend quente e envolvente de cravo e canela, inspirado na força das especiarias.",
         "oil_usage": "<p><strong>Modo de uso.</strong> Aromatizador: adicione 3 a 5 gotas. Uso corporal: sempre diluir em óleo vegetal. Banho aromático: diluir antes do uso.</p>",
-        "oil_alert": "<p><strong>Alerta de uso.</strong> Evite contato do óleo com olhos e mucosas. Não ingerir e manter fora do alcance de crianças.</p>"
+        "oil_alert": "<p><strong>Alerta de uso.</strong> Evite contato do óleo com olhos e mucosas. Não ingerir e manter fora do alcance de crianças.</p>",
+        "composition": "<p>Álcool, água, propilenoglicol e essências de cravo, canela, patchouli e lavanda.</p>",
+        "usage": "<p>Borrife suavemente, preenchendo o ambiente.</p><p>Faça movimentos conscientes, acompanhados de intenção e rezo, permitindo que a fragrância envolva o espaço e desperte simbolicamente a força das ervas e o propósito de cada portal.</p>"
       }
     },
     "linhas": {

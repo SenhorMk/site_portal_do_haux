@@ -1492,3 +1492,15 @@ a.product__text {
     border: none;
   }
 }
+
+/* Product photos blend into the storefront background. */
+media-gallery .product-media-container.media-type-image.global-media-settings {
+  --media-border-width: 0px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+media-gallery .product-media-container.media-type-image.global-media-settings::after {
+  box-shadow: none;
+}

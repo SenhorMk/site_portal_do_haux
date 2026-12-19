@@ -460,7 +460,7 @@ a.portal-mega__category:focus-visible { outline: 2px solid var(--portal-mata); o
 .portal-products__grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 3rem; margin: 0; padding: 0; list-style: none; }
 .portal-products__item { min-width: 0; }
 .portal-products .card { --border-radius: 0px; --border-width: 0px; --image-padding: 0rem; --ratio-percent: 125%; --text-alignment: left; background: transparent; }
-.portal-products .card__inner { background: var(--portal-white); }
+.portal-products .card__inner, .portal-products .card__media .media { background: transparent; }
 .portal-products .card__media .media img { object-fit: contain; padding: 1.5rem; }
 .portal-products .card__inner::after, .portal-products .card::after { box-shadow: none; }
 .portal-products .card__information { padding: 1.6rem 0 0; }
@@ -508,7 +508,7 @@ a.portal-mega__category:focus-visible { outline: 2px solid var(--portal-mata); o
 .portal-selection .portal-prose { color: var(--portal-text-secondary); font-size: 1.5rem; }
 .portal-selection__products { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2.2rem; }
 .portal-selection__product { display: flex; flex-direction: column; gap: 1.2rem; color: var(--portal-text-secondary); text-decoration: none; font-size: 1.3rem; }
-.portal-selection__image { aspect-ratio: 4/5; background-color: var(--portal-white); }
+.portal-selection__image { aspect-ratio: 4/5; background-color: transparent; }
 .portal-selection__image .portal-image { object-fit: contain; padding: 1.2rem; }
 .portal-pillars { padding-block: 5.6rem; border-block: 1px solid var(--portal-border); }
 .portal-pillars__grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(15rem,1fr)); gap: 3.2rem; margin: 0; padding: 0; list-style: none; }

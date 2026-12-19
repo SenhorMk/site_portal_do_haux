@@ -58,12 +58,14 @@
         "story": "<p>Antes das fechaduras, era o fogo que guardava a casa. Ao redor dele a família se reunia, e dele vinham o calor e a sensação de estar protegido. O Portal do Guardião carrega essa memória.</p><p>Canela e cravo trazem o calor das especiarias, o patchouli dá profundidade de terra e a lavanda completa o conjunto. O aroma quente, intenso e envolvente convida à presença, à sustentação e ao resguardo energético, evocando a força ancestral do Guardião.</p><p>Use quando quiser firmar o espaço, antes de um encontro importante ou ao encerrar o dia.</p>",
         "product": "defumador-liquido-portal-do-guardiao",
         "spray_text": "Defumador de ambiente, 100 ml. Um borrifo leva as ervas para o espaço, sem fogo e sem fumaça.",
-        "oil_title": "Óleo essencial Portal do Guardião, 30 ml",
-        "oil_text": "Proteção e firmeza. Um blend quente e envolvente de cravo e canela, inspirado na força das especiarias.",
+        "oil_title": "Óleo essencial Portal do Guardião, 15 ml",
+        "oil_text": "Proteção e firmeza. Aroma de cravo e canela, inspirado na força das especiarias.",
         "oil_usage": "<p><strong>Modo de uso.</strong> Aromatizador: adicione 3 a 5 gotas. Uso corporal: sempre diluir em óleo vegetal. Banho aromático: diluir antes do uso.</p>",
         "oil_alert": "<p><strong>Alerta de uso.</strong> Evite contato do óleo com olhos e mucosas. Não ingerir e manter fora do alcance de crianças.</p>",
         "composition": "<p>Álcool, água, propilenoglicol e essências de cravo, canela, patchouli e lavanda.</p>",
-        "usage": "<p>Borrife suavemente, preenchendo o ambiente.</p><p>Faça movimentos conscientes, acompanhados de intenção e rezo, permitindo que a fragrância envolva o espaço e desperte simbolicamente a força das ervas e o propósito de cada portal.</p>"
+        "usage": "<p>Borrife suavemente, preenchendo o ambiente.</p><p>Faça movimentos conscientes, acompanhados de intenção e rezo, permitindo que a fragrância envolva o espaço e desperte simbolicamente a força das ervas e o propósito de cada portal.</p>",
+        "art": "shopify://shop_images/EDITORIAL-HERO-GUARDIAO.jpg",
+        "oil_product": "oleo-essencial-portal-do-guardiao-15-ml"
       }
     },
     "linhas": {
@@ -75,7 +77,8 @@
             "title": "Portal do Guardião",
             "tagline": "Proteção, firmeza e força ancestral",
             "linha": "guardiao",
-            "handle": "portal-do-guardiao"
+            "handle": "portal-do-guardiao",
+            "image": "shopify://shop_images/EDITORIAL-LINHA-GUARDIAO.jpg"
           }
         },
         "portal-da-luz": {
@@ -84,7 +87,8 @@
             "title": "Portal da Luz",
             "tagline": "Elevação, clareza e conexão espiritual",
             "linha": "luz",
-            "handle": "portal-da-luz"
+            "handle": "portal-da-luz",
+            "image": "shopify://shop_images/EDITORIAL-LINHA-LUZ.jpg"
           }
         },
         "portal-da-harmonia": {
@@ -93,7 +97,8 @@
             "title": "Portal da Harmonia",
             "tagline": "Serenidade, equilíbrio e harmonização",
             "linha": "harmonia",
-            "handle": "portal-da-harmonia"
+            "handle": "portal-da-harmonia",
+            "image": "shopify://shop_images/EDITORIAL-LINHA-HARMONIA.jpg"
           }
         },
         "portal-da-purificacao": {
@@ -102,7 +107,8 @@
             "title": "Portal da Purificação",
             "tagline": "Limpeza, descarrego e renovação",
             "linha": "purificacao",
-            "handle": "portal-da-purificacao"
+            "handle": "portal-da-purificacao",
+            "image": "shopify://shop_images/EDITORIAL-LINHA-PURIFICACAO.jpg"
           }
         }
       },

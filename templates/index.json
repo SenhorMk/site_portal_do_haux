@@ -21,7 +21,9 @@
         "secondary_link": "shopify://collections/defumador",
         "overlay": "balanced",
         "alignment": "left",
-        "graphics": true
+        "graphics": true,
+        "image": "shopify://shop_images/EDITORIAL-HOME-HERO.jpg",
+        "mobile_image": "shopify://shop_images/EDITORIAL-DENTRO-PORTAL.jpg"
       }
     },
     "categories": {
@@ -30,7 +32,7 @@
         "b1": {
           "type": "category",
           "settings": {
-            "image": "shopify://shop_images/Medicinas_mesa.jpg",
+            "image": "shopify://shop_images/EDITORIAL-MEDICINAS.jpg",
             "title": "Medicinas",
             "link": "/collections/rapes",
             "glyph": "erva",
@@ -40,7 +42,7 @@
         "b2": {
           "type": "category",
           "settings": {
-            "image": "shopify://shop_images/Ferramental.jpg",
+            "image": "shopify://shop_images/EDITORIAL-KURIPES.jpg",
             "title": "Ferramentas",
             "link": "/collections/kuripes",
             "glyph": "flecha",
@@ -50,7 +52,7 @@
         "b3": {
           "type": "category",
           "settings": {
-            "image": "shopify://shop_images/Defumador.jpg",
+            "image": "shopify://shop_images/EDITORIAL-DEFUMADORES.jpg",
             "title": "Defumação",
             "link": "/collections/defumador",
             "glyph": "sopro",
@@ -100,7 +102,8 @@
             "title": "Portal do Guardião",
             "tagline": "Proteção, firmeza e força ancestral",
             "linha": "guardiao",
-            "handle": "portal-do-guardiao"
+            "handle": "portal-do-guardiao",
+            "image": "shopify://shop_images/EDITORIAL-LINHA-GUARDIAO.jpg"
           }
         },
         "portal-da-luz": {
@@ -109,7 +112,8 @@
             "title": "Portal da Luz",
             "tagline": "Elevação, clareza e conexão espiritual",
             "linha": "luz",
-            "handle": "portal-da-luz"
+            "handle": "portal-da-luz",
+            "image": "shopify://shop_images/EDITORIAL-LINHA-LUZ.jpg"
           }
         },
         "portal-da-harmonia": {
@@ -118,7 +122,8 @@
             "title": "Portal da Harmonia",
             "tagline": "Serenidade, equilíbrio e harmonização",
             "linha": "harmonia",
-            "handle": "portal-da-harmonia"
+            "handle": "portal-da-harmonia",
+            "image": "shopify://shop_images/EDITORIAL-LINHA-HARMONIA.jpg"
           }
         },
         "portal-da-purificacao": {
@@ -127,7 +132,8 @@
             "title": "Portal da Purificação",
             "tagline": "Limpeza, descarrego e renovação",
             "linha": "purificacao",
-            "handle": "portal-da-purificacao"
+            "handle": "portal-da-purificacao",
+            "image": "shopify://shop_images/EDITORIAL-LINHA-PURIFICACAO.jpg"
           }
         }
       },
@@ -157,7 +163,7 @@
     "origin": {
       "type": "portal-origin",
       "settings": {
-        "image": "shopify://shop_images/Peneira_ervas.jpg",
+        "image": "shopify://shop_images/EDITORIAL-ORIGEM.jpg",
         "eyebrow": "Nossa origem",
         "heading": "Quem prepara, assina",
         "text": "<p>Cada preparo do Portal do Haux tem nome, receita e rótulo próprios. Escolhemos as ervas pelo que elas carregam e escrevemos no frasco o que vai dentro. Se tiver dúvida sobre um produto, fale com a gente no @portaldohauxoficial.</p>",
@@ -169,7 +175,7 @@
     "tools": {
       "type": "portal-tools",
       "settings": {
-        "image": "shopify://shop_images/curipe_BambuBuzio_900x900_2.jpg",
+        "image": "shopify://shop_images/EDITORIAL-FERRAMENTAS.jpg",
         "eyebrow": "Coleção · Ferramentas",
         "heading": "Kuripes e tepis feitos um a um",
         "text": "<p>Cada peça é feita à mão, uma de cada vez, e por isso nenhuma é igual à outra. Escolha pela cor, pelo tamanho e pelo jeito como ela assenta na sua mão.</p>",
@@ -183,13 +189,14 @@
     "immersive": {
       "type": "portal-immersive",
       "settings": {
-        "image": "shopify://shop_images/Smoke_16x9_f25fab1a-e532-4e2f-90ac-8690096263c8.jpg",
+        "image": "shopify://shop_images/EDITORIAL-SEM-FUMACA.jpg",
         "eyebrow": "Defumação",
         "heading": "Limpar o ar sem acender nada",
         "text": "<p>O defumador líquido leva as ervas para um borrifo. Não tem brasa, fumaça nem cinza, então dá para usar no apartamento, no escritório ou no carro. São quatro linhas, cada uma com as suas ervas.</p>",
         "label": "Ver defumadores",
         "link": "/collections/defumador",
-        "graphics": true
+        "graphics": true,
+        "mobile_image": "shopify://shop_images/EDITORIAL-DEFUMADORES.jpg"
       }
     },
     "selection": {
@@ -337,7 +344,7 @@
         "b7"
       ],
       "settings": {
-        "image": "shopify://shop_images/blog-3.jpg",
+        "image": "shopify://shop_images/EDITORIAL-DENTRO-PORTAL.jpg",
         "heading": "Dentro do Portal",
         "text": "<p>Para quem está entrando neste universo agora.</p>",
         "alphabet_heading": "Alfabeto do Portal",
@@ -351,28 +358,32 @@
           "type": "video",
           "settings": {
             "title": "O peso de um kuripe",
-            "category": "Ferramentas"
+            "category": "Ferramentas",
+            "poster": "shopify://shop_images/039-KURIPE-CENOGRAFICA.png"
           }
         },
         "b2": {
           "type": "video",
           "settings": {
             "title": "Dois borrifos",
-            "category": "Defumação"
+            "category": "Defumação",
+            "poster": "shopify://shop_images/EDITORIAL-DEFUMADORES.jpg"
           }
         },
         "b3": {
           "type": "video",
           "settings": {
             "title": "A peneira",
-            "category": "Medicinas"
+            "category": "Medicinas",
+            "poster": "shopify://shop_images/Peneira_ervas.jpg"
           }
         },
         "b4": {
           "type": "video",
           "settings": {
             "title": "Como seu pedido sai",
-            "category": "Do Portal"
+            "category": "Do Portal",
+            "poster": "shopify://shop_images/EDITORIAL-PEDIDO.jpg"
           }
         }
       },

@@ -33,10 +33,12 @@
         "usage": "<p>Borrife suavemente, preenchendo o ambiente.</p><p>Faça movimentos conscientes, acompanhados de intenção e rezo, permitindo que a fragrância envolva o espaço e desperte simbolicamente a força das ervas e o propósito de cada portal.</p>",
         "product": "defumador-liquido-portal-da-luz",
         "spray_text": "Defumador de ambiente, 100 ml. Um borrifo leva as ervas para o espaço, sem fogo e sem fumaça.",
-        "oil_title": "Óleo essencial Portal da Luz, 30 ml",
-        "oil_text": "Despertar em luz. Um encontro entre a delicadeza floral e o frescor das ervas, com jasmim e alecrim.",
+        "oil_title": "Óleo essencial Portal da Luz, 15 ml",
+        "oil_text": "Despertar em luz. Aroma floral de Ylang Ylang, inspirado na elevação e na clareza.",
         "oil_usage": "<p><strong>Modo de uso.</strong> Aromatizador: adicione 3 a 5 gotas. Uso corporal: sempre diluir em óleo vegetal. Banho aromático: diluir antes do uso.</p>",
-        "oil_alert": "<p><strong>Alerta de uso.</strong> Evite contato do óleo com olhos e mucosas. Não ingerir e manter fora do alcance de crianças.</p>"
+        "oil_alert": "<p><strong>Alerta de uso.</strong> Evite contato do óleo com olhos e mucosas. Não ingerir e manter fora do alcance de crianças.</p>",
+        "art": "shopify://shop_images/EDITORIAL-HERO-LUZ.jpg",
+        "oil_product": "oleo-essencial-portal-da-luz-15-ml"
       }
     },
     "linhas": {
@@ -48,7 +50,8 @@
             "title": "Portal do Guardião",
             "tagline": "Proteção, firmeza e força ancestral",
             "linha": "guardiao",
-            "handle": "portal-do-guardiao"
+            "handle": "portal-do-guardiao",
+            "image": "shopify://shop_images/EDITORIAL-LINHA-GUARDIAO.jpg"
           }
         },
         "portal-da-luz": {
@@ -57,7 +60,8 @@
             "title": "Portal da Luz",
             "tagline": "Elevação, clareza e conexão espiritual",
             "linha": "luz",
-            "handle": "portal-da-luz"
+            "handle": "portal-da-luz",
+            "image": "shopify://shop_images/EDITORIAL-LINHA-LUZ.jpg"
           }
         },
         "portal-da-harmonia": {
@@ -66,7 +70,8 @@
             "title": "Portal da Harmonia",
             "tagline": "Serenidade, equilíbrio e harmonização",
             "linha": "harmonia",
-            "handle": "portal-da-harmonia"
+            "handle": "portal-da-harmonia",
+            "image": "shopify://shop_images/EDITORIAL-LINHA-HARMONIA.jpg"
           }
         },
         "portal-da-purificacao": {
@@ -75,7 +80,8 @@
             "title": "Portal da Purificação",
             "tagline": "Limpeza, descarrego e renovação",
             "linha": "purificacao",
-            "handle": "portal-da-purificacao"
+            "handle": "portal-da-purificacao",
+            "image": "shopify://shop_images/EDITORIAL-LINHA-PURIFICACAO.jpg"
           }
         }
       },

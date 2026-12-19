@@ -1,5 +1,5 @@
 {% doc %}
-  Products of a subcategory's collection inside the Produtos menu: up to four, each with a small photo,
+  Products of a subcategory's collection inside the Produtos menu: up to four product links,
   then "Ver todos" when the collection has more. Renders nothing for a missing or empty collection.
 
   @param {object} collection - The subcategory's collection
@@ -9,9 +9,6 @@
     {%- for product in collection.products limit: 4 -%}
       <li>
         <a class="portal-mega__product" href="{{ product.url }}">
-          {%- if product.featured_image -%}
-            {{- product.featured_image | image_url: width: 96, height: 96, crop: 'center' | image_tag: loading: 'lazy', width: 32, height: 32, alt: '', class: 'portal-mega__product-image' -}}
-          {%- endif -%}
           <span>{{ product.title | escape }}</span>
         </a>
       </li>

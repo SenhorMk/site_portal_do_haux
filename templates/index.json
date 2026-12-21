@@ -195,7 +195,7 @@
         "text": "<p>O defumador líquido leva as ervas para um borrifo. Não tem brasa, fumaça nem cinza, então dá para usar no apartamento, no escritório ou no carro. São quatro linhas, cada uma com as suas ervas.</p>",
         "label": "Ver defumadores",
         "link": "/collections/defumador",
-        "graphics": true,
+        "graphics": false,
         "mobile_image": "shopify://shop_images/EDITORIAL-DEFUMADORES.jpg"
       }
     },

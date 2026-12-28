@@ -1,0 +1,27 @@
+{%- doc -%}
+  Free-shipping progress for the cart. Hidden when the theme setting is 0 or the cart is empty.
+{%- enddoc -%}
+{%- liquid
+  assign threshold = settings.portal_free_shipping | default: 0 | times: 100
+-%}
+{%- if threshold > 0 and cart.item_count > 0 -%}
+  {%- liquid
+    assign missing = threshold | minus: cart.total_price
+    assign percent = cart.total_price | times: 100 | divided_by: threshold
+    if percent > 100
+      assign percent = 100
+    endif
+  -%}
+  <div class="portal-shipping-bar{% if missing <= 0 %} is-complete{% endif %}">
+    <p class="portal-shipping-bar__text">
+      {%- if missing > 0 -%}
+        Faltam <strong>{{ missing | money }}</strong> para o frete grátis
+      {%- else -%}
+        <strong>Seu pedido tem frete grátis</strong>
+      {%- endif -%}
+    </p>
+    <div class="portal-shipping-bar__track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ percent }}" aria-label="Progresso para o frete grátis">
+      <span style="width: {{ percent }}%"></span>
+    </div>
+  </div>
+{%- endif -%}

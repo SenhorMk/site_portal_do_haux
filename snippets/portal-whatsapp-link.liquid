@@ -1,0 +1,14 @@
+{%- doc -%}
+  Prints the wa.me URL built from the theme setting "Número do WhatsApp", or nothing when it is blank.
+{%- enddoc -%}
+{%- liquid
+  assign raw = settings.portal_whatsapp
+  assign digits = raw | remove: ' ' | remove: '-' | remove: '(' | remove: ')' | remove: '+' | remove: '.'
+  if digits != blank
+    echo 'https://wa.me/' | append: digits
+    if settings.portal_whatsapp_message != blank
+      assign message = settings.portal_whatsapp_message | url_encode | replace: '+', '%20'
+      echo '?text=' | append: message
+    endif
+  endif
+-%}

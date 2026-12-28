@@ -1451,5 +1451,84 @@
         "default": "scheme-1"
       }
     ]
+  },
+  {
+    "name": "Portal · Vendas",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Itens deixados em branco ou em 0 ficam escondidos na loja."
+      },
+      {
+        "type": "header",
+        "content": "WhatsApp"
+      },
+      {
+        "type": "text",
+        "id": "portal_whatsapp",
+        "label": "Número do WhatsApp",
+        "info": "Com DDI e DDD, ex.: +55 42 99999-0000. Liga o botão flutuante e o contato do rodapé."
+      },
+      {
+        "type": "text",
+        "id": "portal_whatsapp_message",
+        "label": "Mensagem inicial",
+        "default": "Olá! Vim pelo site do Portal do Haux e tenho uma dúvida."
+      },
+      {
+        "type": "checkbox",
+        "id": "portal_whatsapp_float",
+        "label": "Mostrar botão flutuante",
+        "default": true
+      },
+      {
+        "type": "header",
+        "content": "Frete grátis"
+      },
+      {
+        "type": "number",
+        "id": "portal_free_shipping",
+        "label": "Frete grátis a partir de (R$)",
+        "info": "Mostra a barra \"faltam R$ X\" no carrinho e o aviso na página de produto. Use o mesmo valor configurado em Configurações → Frete. 0 esconde."
+      },
+      {
+        "type": "header",
+        "content": "Pagamento"
+      },
+      {
+        "type": "number",
+        "id": "portal_pix_discount",
+        "label": "Desconto no Pix (%)",
+        "info": "Mostra o preço no Pix abaixo do preço. O desconto precisa existir de verdade no checkout (app ou desconto automático). 0 esconde."
+      },
+      {
+        "type": "checkbox",
+        "id": "portal_pix_badge",
+        "label": "Mostrar selo do Pix no rodapé e na página de produto",
+        "default": false
+      },
+      {
+        "type": "number",
+        "id": "portal_installments",
+        "label": "Parcelas sem juros",
+        "info": "Ex.: 3 mostra \"até 3x de R$ X sem juros\". 0 ou 1 esconde."
+      },
+      {
+        "type": "number",
+        "id": "portal_installment_min",
+        "label": "Valor mínimo da parcela (R$)",
+        "default": 10
+      },
+      {
+        "type": "header",
+        "content": "Garantias na página de produto"
+      },
+      {
+        "type": "checkbox",
+        "id": "portal_trust",
+        "label": "Mostrar garantias abaixo do botão de compra",
+        "default": true
+      }
+    ]
   }
 ]

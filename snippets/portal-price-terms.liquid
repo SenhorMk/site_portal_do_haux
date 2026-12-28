@@ -1,0 +1,28 @@
+{%- doc -%}
+  Pix price and interest-free installments under the product price, from the "Portal · Vendas" settings.
+  @param {object} variant - The selected variant.
+{%- enddoc -%}
+{%- liquid
+  assign price = variant.price
+  assign pix = settings.portal_pix_discount | default: 0
+  assign n = settings.portal_installments | default: 0
+  assign min_parcel = settings.portal_installment_min | default: 0 | times: 100
+  if n > 1 and min_parcel > 0
+    assign max_n = price | divided_by: min_parcel | floor
+    if max_n < n
+      assign n = max_n
+    endif
+  endif
+-%}
+{%- if pix > 0 or n > 1 -%}
+  <ul class="portal-price-terms" role="list">
+    {%- if pix > 0 -%}
+      {%- assign pix_price = 100 | minus: pix | times: price | divided_by: 100 | round -%}
+      <li><strong>{{ pix_price | money }}</strong> no Pix ({{ pix }}% de desconto)</li>
+    {%- endif -%}
+    {%- if n > 1 -%}
+      {%- assign parcel = price | times: 1.0 | divided_by: n | ceil -%}
+      <li>ou até {{ n }}x de {{ parcel | money }} sem juros</li>
+    {%- endif -%}
+  </ul>
+{%- endif -%}

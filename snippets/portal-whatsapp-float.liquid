@@ -1,0 +1,10 @@
+{%- doc -%}
+  Floating WhatsApp button. Shows only when the theme has a number and the float is on.
+{%- enddoc -%}
+{%- capture wa_url -%}{%- render 'portal-whatsapp-link' -%}{%- endcapture -%}
+{%- if wa_url != blank and settings.portal_whatsapp_float -%}
+  <a class="portal-wa-float" href="{{ wa_url }}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <span class="svg-wrapper" aria-hidden="true">{% render 'portal-icon-whatsapp' %}</span>
+    <span class="portal-wa-float__label">Dúvidas? Fale com a gente</span>
+  </a>
+{%- endif -%}

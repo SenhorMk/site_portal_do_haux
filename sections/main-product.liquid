@@ -113,6 +113,7 @@
                     show_badges: true,
                     price_class: 'price--large'
                   -%}
+                  {%- render 'portal-price-terms', variant: product.selected_or_first_available_variant -%}
                 </div>
                 {%- if product.quantity_price_breaks_configured? -%}
                   <div class="volume-pricing-note" id="Volume-Note-{{ section.id }}">
@@ -485,6 +486,7 @@
                   section_id: section.id,
                   show_pickup_availability: true
                 -%}
+                {%- render 'portal-trust' -%}
               {%- when 'rating' -%}
                 {%- if product.metafields.reviews.rating.value != blank -%}
                   <div class="rating-wrapper">

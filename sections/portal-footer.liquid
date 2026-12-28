@@ -1,8 +1,9 @@
 {%- liquid
   assign logo = section.settings.logo | default: settings.logo
-  assign whatsapp_digits = section.settings.whatsapp | remove: ' ' | remove: '-' | remove: '(' | remove: ')' | remove: '+'
+  assign whatsapp_raw = section.settings.whatsapp | default: settings.portal_whatsapp
+  assign whatsapp_digits = whatsapp_raw | remove: ' ' | remove: '-' | remove: '(' | remove: ')' | remove: '+'
   assign has_contact = false
-  if section.settings.whatsapp != blank or section.settings.email != blank or section.settings.hours != blank
+  if whatsapp_raw != blank or section.settings.email != blank or section.settings.hours != blank
     assign has_contact = true
   endif
   assign socials = 'instagram,facebook,tiktok,youtube,pinterest' | split: ','
@@ -46,7 +47,7 @@
         <h2 class="portal-eyebrow">{{ section.settings.contact_heading | escape }}</h2>
         <ul class="portal-footer__contact" role="list">
           {%- if whatsapp_digits != blank -%}
-            <li><a href="https://wa.me/{{ whatsapp_digits }}" target="_blank" rel="noopener"><span class="portal-footer__label">WhatsApp</span>{{ section.settings.whatsapp | escape }}</a></li>
+            <li><a href="https://wa.me/{{ whatsapp_digits }}" target="_blank" rel="noopener"><span class="portal-footer__label">WhatsApp</span>{{ whatsapp_raw | escape }}</a></li>
           {%- endif -%}
           {%- if section.settings.hours != blank -%}
             <li><span class="portal-footer__label">{{ section.settings.hours_label | escape }}</span>{{ section.settings.hours | escape }}</li>
@@ -72,6 +73,24 @@
         </div>
       {%- endif -%}
     {%- endfor -%}
+
+    {%- if section.settings.show_policies -%}
+      <div class="portal-footer__column">
+        <h2 class="portal-eyebrow">{{ section.settings.policies_heading | escape }}</h2>
+        <nav aria-label="{{ section.settings.policies_heading | escape }}">
+          <ul role="list">
+            {%- if pages.contact != blank and pages.contact.url != blank -%}
+              <li><a href="{{ pages.contact.url }}">{{ pages.contact.title | default: 'Contato' | escape }}</a></li>
+            {%- endif -%}
+            {%- for policy in shop.policies -%}
+              {%- if policy.body != blank -%}
+                <li><a href="{{ policy.url }}">{{ policy.title | escape }}</a></li>
+              {%- endif -%}
+            {%- endfor -%}
+          </ul>
+        </nav>
+      </div>
+    {%- endif -%}
 
     {%- if section.settings.show_newsletter -%}
       <div class="portal-footer__newsletter">
@@ -112,11 +131,14 @@
       {%- if section.settings.registration != blank %} · CNPJ {{ section.settings.registration | escape }}{% endif -%}
       {%- if section.settings.legal != blank %} · {{ section.settings.legal | escape }}{% endif -%}
     </p>
-    {%- if section.settings.payments and shop.enabled_payment_types.size > 0 -%}
+    {%- if section.settings.payments and shop.enabled_payment_types.size > 0 or settings.portal_pix_badge -%}
       <ul class="portal-footer__payments" role="list" aria-label="{{ 'sections.footer.payment' | t }}">
         {%- for type in shop.enabled_payment_types -%}
           <li>{{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}</li>
         {%- endfor -%}
+        {%- if settings.portal_pix_badge -%}
+          <li class="portal-footer__pix">{% render 'portal-icon-pix' %}<span>Pix</span></li>
+        {%- endif -%}
       </ul>
     {%- endif -%}
   </div>
@@ -172,6 +194,23 @@
     {
       "type": "paragraph",
       "content": "Instagram e outras redes vêm de Configurações do tema → Mídias sociais."
+    },
+    {
+      "type": "header",
+      "content": "Políticas"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_policies",
+      "label": "Mostrar coluna com Contato e as políticas da loja",
+      "info": "Lista sozinha as políticas preenchidas em Configurações → Políticas.",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "policies_heading",
+      "label": "Título",
+      "default": "A loja"
     },
     {
       "type": "header",
